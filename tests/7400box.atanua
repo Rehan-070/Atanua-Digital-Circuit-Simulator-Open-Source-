@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<Atanua Version="Atanua/Win32 1.1.110506b - Atanua Developer" ChipCount="25" WireCount="24" key="137897" scale="16">
+    <Chip Name="7400" xpos="1605632" ypos="786432" rot="0" key="15327" />
+    <Chip Name="External Pin" xpos="1933312" ypos="1277952" rot="0" key="25259">00FFFFFF000000033C4131</Chip>
+    <Chip Name="External Pin" xpos="1933312" ypos="1212416" rot="0" key="46315">00FFFFFF000000033C4231</Chip>
+    <Chip Name="Connection Pin" xpos="1605632" ypos="1277952" rot="0" key="59352" />
+    <Chip Name="Connection Pin" xpos="1638400" ypos="1212416" rot="0" key="71624" />
+    <Chip Name="External Pin" xpos="1933312" ypos="1146880" rot="0" key="81171">00FFFFFF000000033C5931</Chip>
+    <Chip Name="Connection Pin" xpos="1671168" ypos="1146880" rot="0" key="89905" />
+    <Chip Name="External Pin" xpos="1933312" ypos="1081344" rot="0" key="97225">00FFFFFF000000033C4132</Chip>
+    <Chip Name="Connection Pin" xpos="1703936" ypos="1081344" rot="0" key="91182" />
+    <Chip Name="External Pin" xpos="1933312" ypos="1015808" rot="0" key="101461">00FFFFFF000000033C4232</Chip>
+    <Chip Name="Connection Pin" xpos="1736704" ypos="1015808" rot="0" key="109483" />
+    <Chip Name="External Pin" xpos="1933312" ypos="950272" rot="0" key="118796">00FFFFFF000000033C5932</Chip>
+    <Chip Name="Connection Pin" xpos="1769472" ypos="950272" rot="0" key="129511" />
+    <Chip Name="External Pin" xpos="1900544" ypos="360448" rot="0" key="408485">00FFFFFF000000033E4234</Chip>
+    <Chip Name="Connection Pin" xpos="1638400" ypos="360448" rot="0" key="411446" />
+    <Chip Name="External Pin" xpos="1900544" ypos="425984" rot="0" key="422039">00FFFFFF000000033E4134</Chip>
+    <Chip Name="Connection Pin" xpos="1671168" ypos="425984" rot="0" key="429636" />
+    <Chip Name="External Pin" xpos="1900544" ypos="491520" rot="0" key="436903">00FFFFFF000000033E5934</Chip>
+    <Chip Name="Connection Pin" xpos="1703936" ypos="491520" rot="0" key="443736" />
+    <Chip Name="External Pin" xpos="1900544" ypos="557056" rot="0" key="455375">00FFFFFF000000033E4233</Chip>
+    <Chip Name="Connection Pin" xpos="1736704" ypos="557056" rot="0" key="466863" />
+    <Chip Name="External Pin" xpos="1900544" ypos="622592" rot="0" key="460809">00FFFFFF000000033E4133</Chip>
+    <Chip Name="Connection Pin" xpos="1769472" ypos="622592" rot="0" key="469193" />
+    <Chip Name="External Pin" xpos="1900544" ypos="688128" rot="0" key="468444">00FFFFFF000000033E5933</Chip>
+    <Chip Name="Connection Pin" xpos="1802240" ypos="688128" rot="0" key="475541" />
+    <Wire chip1="0" pad1="6" chip2="3" pad2="0" key="33853" />
+    <Wire chip1="3" pad1="0" chip2="1" pad2="0" key="59352" />
+    <Wire chip1="2" pad1="0" chip2="4" pad2="0" key="70405" />
+    <Wire chip1="4" pad1="0" chip2="0" pad2="7" key="71624" />
+    <Wire chip1="5" pad1="0" chip2="6" pad2="0" key="74828" />
+    <Wire chip1="6" pad1="0" chip2="0" pad2="8" key="89905" />
+    <Wire chip1="7" pad1="0" chip2="8" pad2="0" key="90865" />
+    <Wire chip1="8" pad1="0" chip2="0" pad2="9" key="91182" />
+    <Wire chip1="9" pad1="0" chip2="10" pad2="0" key="112211" />
+    <Wire chip1="10" pad1="0" chip2="0" pad2="10" key="109483" />
+    <Wire chip1="11" pad1="0" chip2="12" pad2="0" key="116138" />
+    <Wire chip1="12" pad1="0" chip2="0" pad2="11" key="129511" />
+    <Wire chip1="13" pad1="0" chip2="14" pad2="0" key="413955" />
+    <Wire chip1="14" pad1="0" chip2="0" pad2="0" key="411446" />
+    <Wire chip1="15" pad1="0" chip2="16" pad2="0" key="428694" />
+    <Wire chip1="16" pad1="0" chip2="0" pad2="1" key="429636" />
+    <Wire chip1="17" pad1="0" chip2="18" pad2="0" key="449950" />
+    <Wire chip1="18" pad1="0" chip2="0" pad2="2" key="443736" />
+    <Wire chip1="19" pad1="0" chip2="20" pad2="0" key="465677" />
+    <Wire chip1="20" pad1="0" chip2="0" pad2="3" key="466863" />
+    <Wire chip1="21" pad1="0" chip2="22" pad2="0" key="472096" />
+    <Wire chip1="22" pad1="0" chip2="0" pad2="4" key="469193" />
+    <Wire chip1="23" pad1="0" chip2="24" pad2="0" key="475849" />
+    <Wire chip1="24" pad1="0" chip2="0" pad2="5" key="475541" />
+</Atanua>

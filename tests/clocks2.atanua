@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<Atanua Version="Atanua/Win32 1.1.110510b - Atanua Developer" ChipCount="9" WireCount="8" key="53182" scale="16">
+    <Chip Name="LogicProbe" xpos="2031616" ypos="1245184" rot="0" key="38297" />
+    <Chip Name="Clock 500Hz" xpos="1146880" ypos="1474560" rot="0" key="102523" />
+    <Chip Name="Clock 200Hz" xpos="1114112" ypos="1245184" rot="0" key="112710" />
+    <Chip Name="Clock 100Hz" xpos="1277952" ypos="1081344" rot="0" key="84218" />
+    <Chip Name="Clock 50Hz" xpos="1146880" ypos="1671168" rot="0" key="86999" />
+    <Chip Name="Clock 20Hz" xpos="1212416" ypos="1867776" rot="0" key="94347" />
+    <Chip Name="Clock 10Hz" xpos="1441792" ypos="1933312" rot="0" key="65539" />
+    <Chip Name="Clock 5Hz" xpos="1736704" ypos="1900544" rot="0" key="74207" />
+    <Chip Name="Clock 2Hz" xpos="1703936" ypos="1146880" rot="0" key="192059" />
+    <Wire chip1="1" pad1="0" chip2="0" pad2="7" key="107000" />
+    <Wire chip1="2" pad1="0" chip2="0" pad2="6" key="85040" />
+    <Wire chip1="3" pad1="0" chip2="0" pad2="5" key="89164" />
+    <Wire chip1="4" pad1="0" chip2="0" pad2="4" key="92315" />
+    <Wire chip1="5" pad1="0" chip2="0" pad2="3" key="67030" />
+    <Wire chip1="6" pad1="0" chip2="0" pad2="2" key="70893" />
+    <Wire chip1="7" pad1="0" chip2="0" pad2="1" key="79330" />
+    <Wire chip1="8" pad1="0" chip2="0" pad2="0" key="189475" />
+</Atanua>

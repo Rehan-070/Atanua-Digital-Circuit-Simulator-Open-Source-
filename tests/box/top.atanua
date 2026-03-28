@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+<Atanua Version="Atanua/Win32 1.2.130616 (debug) - Atanua Developer" ChipCount="8" WireCount="7" key="127597" scale="16">
+    <Chip Name="xorbox.atanua" xpos="819200" ypos="655360" rot="0" key="6101" />
+    <Chip Name="switch (&apos;0&apos;)" xpos="360448" ypos="720896" rot="0" key="254381" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="524288" ypos="720896" rot="0" key="250549" />
+    <Chip Name="Connection Pin" xpos="884736" ypos="1015808" rot="0" key="244043" />
+    <Chip Name="Connection Pin" xpos="557056" ypos="1015808" rot="0" key="240011" />
+    <Chip Name="Connection Pin" xpos="393216" ypos="983040" rot="0" key="236988" />
+    <Chip Name="Connection Pin" xpos="851968" ypos="983040" rot="0" key="233021" />
+    <Chip Name="LED (br.blue)" xpos="851968" ypos="327680" rot="0" key="217950" />
+    <Wire chip1="2" pad1="0" chip2="4" pad2="0" key="243470" />
+    <Wire chip1="3" pad1="0" chip2="0" pad2="1" key="244043" />
+    <Wire chip1="4" pad1="0" chip2="3" pad2="0" key="240011" />
+    <Wire chip1="1" pad1="0" chip2="5" pad2="0" key="235861" />
+    <Wire chip1="5" pad1="0" chip2="6" pad2="0" key="236988" />
+    <Wire chip1="6" pad1="0" chip2="0" pad2="0" key="233021" />
+    <Wire chip1="7" pad1="0" chip2="0" pad2="2" key="219592" />
+</Atanua>

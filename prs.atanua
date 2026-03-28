@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<Atanua Version="Atanua/Win32 1.3.141220 - [No user name set]" ChipCount="22" WireCount="16" key="839756" scale="16">
+    <Chip Name="logic AND" xpos="1343488" ypos="688128" rot="0" key="580043" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="917504" ypos="524288" rot="0" key="549493" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="917504" ypos="720896" rot="0" key="647578" />
+    <Chip Name="LED (cyan)" xpos="1703936" ypos="589824" rot="0" key="392588" />
+    <Chip Name="7408" xpos="851968" ypos="1572864" rot="0" key="426952" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="655360" ypos="1540096" rot="0" key="469654" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="917504" ypos="1736704" rot="0" key="65035" />
+    <Chip Name="LED (blue)" xpos="1277952" ypos="1638400" rot="0" key="40727" />
+    <Chip Name="logic XOR" xpos="3375104" ypos="229376" rot="0" key="1633502" />
+    <Chip Name="logic XOR" xpos="3375104" ypos="753664" rot="0" key="1589433" />
+    <Chip Name="logic XOR" xpos="3375104" ypos="491520" rot="0" key="1687356" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="2883584" ypos="131072" rot="0" key="1658429" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="2883584" ypos="360448" rot="0" key="1664937" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="2883584" ypos="622592" rot="0" key="1646378" />
+    <Chip Name="switch (&apos;1&apos;)" xpos="2883584" ypos="884736" rot="0" key="1652747" />
+    <Chip Name="LED (yellow)" xpos="3997696" ypos="131072" rot="0" key="1807371" />
+    <Chip Name="LED (yellow)" xpos="3997696" ypos="393216" rot="0" key="1804680" />
+    <Chip Name="LED (yellow)" xpos="3997696" ypos="655360" rot="0" key="1817958" />
+    <Chip Name="LED (red)" xpos="3997696" ypos="884736" rot="0" key="1326527" />
+    <Chip Name="Label (0.1pt)" xpos="504925" ypos="176334" rot="0" key="1199434">0019999900000006414C4A414B61</Chip>
+    <Chip Name="Label (3pt)" xpos="513707" ypos="152085" rot="0" key="1179652">02FFFFFC0000000450522031</Chip>
+    <Chip Name="Label (3pt)" xpos="3123088" ypos="1374201" rot="0" key="1291965">02FFFFFC0000000450522032</Chip>
+    <Wire chip1="0" pad1="0" chip2="1" pad2="0" key="596634" />
+    <Wire chip1="0" pad1="1" chip2="2" pad2="0" key="602205" />
+    <Wire chip1="0" pad1="2" chip2="3" pad2="0" key="361387" />
+    <Wire chip1="4" pad1="8" chip2="7" pad2="0" key="46244" />
+    <Wire chip1="4" pad1="6" chip2="5" pad2="0" key="19096" />
+    <Wire chip1="4" pad1="7" chip2="6" pad2="0" key="30572" />
+    <Wire chip1="11" pad1="0" chip2="8" pad2="0" key="1735417" />
+    <Wire chip1="12" pad1="0" chip2="10" pad2="0" key="1730330" />
+    <Wire chip1="13" pad1="0" chip2="9" pad2="0" key="1708670" />
+    <Wire chip1="8" pad1="1" chip2="10" pad2="2" key="1712825" />
+    <Wire chip1="10" pad1="1" chip2="9" pad2="2" key="1823484" />
+    <Wire chip1="8" pad1="2" chip2="15" pad2="0" key="1793758" />
+    <Wire chip1="10" pad1="2" chip2="16" pad2="0" key="1788448" />
+    <Wire chip1="9" pad1="2" chip2="17" pad2="0" key="1777309" />
+    <Wire chip1="14" pad1="0" chip2="9" pad2="1" key="1360463" />
+    <Wire chip1="14" pad1="0" chip2="18" pad2="0" key="1430313" />
+</Atanua>

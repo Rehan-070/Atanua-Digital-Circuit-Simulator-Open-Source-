@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<Atanua Version="Atanua/Win32 1.1.101101 - Atanua Developer" ChipCount="28" WireCount="26" key="112928" scale="16">
+    <Chip Name="Clock 200Hz" xpos="-32768" ypos="262144" rot="0" key="236465" />
+    <Chip Name="Clock 100Hz" xpos="-32768" ypos="458752" rot="0" key="234008" />
+    <Chip Name="Clock 50Hz" xpos="-32768" ypos="655360" rot="0" key="231627" />
+    <Chip Name="Clock 20Hz" xpos="-32768" ypos="851968" rot="0" key="229673" />
+    <Chip Name="Clock 10Hz" xpos="-32768" ypos="1048576" rot="0" key="257203" />
+    <Chip Name="Clock 5Hz" xpos="-32768" ypos="1212416" rot="0" key="252510" />
+    <Chip Name="Clock 2Hz" xpos="-32768" ypos="1376256" rot="0" key="250594" />
+    <Chip Name="logic AND" xpos="458752" ypos="327680" rot="0" key="211931" />
+    <Chip Name="logic AND" xpos="458752" ypos="524288" rot="0" key="208923" />
+    <Chip Name="logic AND" xpos="458752" ypos="688128" rot="0" key="210139" />
+    <Chip Name="logic AND" xpos="458752" ypos="851968" rot="0" key="207043" />
+    <Chip Name="logic AND" xpos="458752" ypos="1015808" rot="0" key="208801" />
+    <Chip Name="logic AND" xpos="458752" ypos="1179648" rot="0" key="205590" />
+    <Chip Name="logic AND" xpos="458752" ypos="1343488" rot="0" key="206411" />
+    <Chip Name="LED (br.blue)" xpos="1146880" ypos="196608" rot="0" key="197468" />
+    <Chip Name="LED (br.blue)" xpos="1179648" ypos="425984" rot="0" key="198387" />
+    <Chip Name="LED (br.blue)" xpos="1179648" ypos="655360" rot="0" key="228359" />
+    <Chip Name="LED (br.blue)" xpos="1212416" ypos="819200" rot="0" key="225721" />
+    <Chip Name="LED (br.blue)" xpos="1212416" ypos="1015808" rot="0" key="226429" />
+    <Chip Name="LED (br.blue)" xpos="1212416" ypos="1179648" rot="0" key="224227" />
+    <Chip Name="LED (br.blue) inverted" xpos="1572864" ypos="196608" rot="0" key="154466" />
+    <Chip Name="LED (br.blue) inverted" xpos="1703936" ypos="294912" rot="0" key="152242" />
+    <Chip Name="LED (br.blue) inverted" xpos="1802240" ypos="425984" rot="0" key="150410" />
+    <Chip Name="LED (br.blue) inverted" xpos="1867776" ypos="557056" rot="0" key="151540" />
+    <Chip Name="LED (br.blue) inverted" xpos="1933312" ypos="720896" rot="0" key="148064" />
+    <Chip Name="LED (br.blue) inverted" xpos="1998848" ypos="884736" rot="0" key="149082" />
+    <Chip Name="LED (br.blue)" xpos="425984" ypos="65536" rot="0" key="75310" />
+    <Chip Name="LED (br.blue)" xpos="327680" ypos="1441792" rot="0" key="96892" />
+    <Wire chip1="0" pad1="0" chip2="7" pad2="0" key="217111" />
+    <Wire chip1="1" pad1="0" chip2="7" pad2="1" key="216459" />
+    <Wire chip1="7" pad1="2" chip2="14" pad2="0" key="213649" />
+    <Wire chip1="1" pad1="0" chip2="8" pad2="0" key="177782" />
+    <Wire chip1="8" pad1="1" chip2="2" pad2="0" key="175886" />
+    <Wire chip1="8" pad1="2" chip2="15" pad2="0" key="173594" />
+    <Wire chip1="2" pad1="0" chip2="9" pad2="0" key="163971" />
+    <Wire chip1="9" pad1="1" chip2="3" pad2="0" key="165566" />
+    <Wire chip1="9" pad1="2" chip2="16" pad2="0" key="192787" />
+    <Wire chip1="3" pad1="0" chip2="10" pad2="0" key="188977" />
+    <Wire chip1="10" pad1="1" chip2="4" pad2="0" key="186965" />
+    <Wire chip1="10" pad1="2" chip2="17" pad2="0" key="184851" />
+    <Wire chip1="11" pad1="0" chip2="4" pad2="0" key="180406" />
+    <Wire chip1="11" pad1="1" chip2="5" pad2="0" key="145925" />
+    <Wire chip1="11" pad1="2" chip2="18" pad2="0" key="144508" />
+    <Wire chip1="12" pad1="0" chip2="5" pad2="0" key="139560" />
+    <Wire chip1="12" pad1="1" chip2="6" pad2="0" key="140818" />
+    <Wire chip1="12" pad1="2" chip2="19" pad2="0" key="135269" />
+    <Wire chip1="20" pad1="0" chip2="14" pad2="0" key="374299" />
+    <Wire chip1="15" pad1="0" chip2="21" pad2="0" key="368766" />
+    <Wire chip1="22" pad1="0" chip2="16" pad2="0" key="368114" />
+    <Wire chip1="17" pad1="0" chip2="23" pad2="0" key="365639" />
+    <Wire chip1="24" pad1="0" chip2="18" pad2="0" key="364274" />
+    <Wire chip1="25" pad1="0" chip2="19" pad2="0" key="392492" />
+    <Wire chip1="26" pad1="0" chip2="7" pad2="0" key="73449" />
+    <Wire chip1="27" pad1="0" chip2="6" pad2="0" key="95304" />
+</Atanua>
